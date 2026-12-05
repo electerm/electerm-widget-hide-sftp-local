@@ -1,6 +1,6 @@
 # 隐藏 SFTP 本地面板
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 隐藏 sftp 面板的本地部分，远程部分占满整个宽度。
 
