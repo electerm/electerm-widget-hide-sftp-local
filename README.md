@@ -1,6 +1,6 @@
 # Hide SFTP Local Pane
 
-English | [中文](README_CN.md)
+English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Hide the local half of the SFTP panel; the remote half takes the full width.
 
